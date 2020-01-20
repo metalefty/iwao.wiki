@@ -31,7 +31,7 @@ slack:
 
 その他の設定項目は`IwaoConfig`でRDBに登録する。
 
-`db/seeds.rb` を
+`db/seeds.rb` を編集し、`rake db:seed` でデータを投入する。
 
 |項目名(name)   | 内容例(content)| 解説 |
 | ------------- | ------------- |----|
@@ -43,6 +43,6 @@ slack:
 | :email_subject_registration_receipt | ゲストWi-Fi利用登録を受け付けました | (利用者向け) 登録受付メールの件名|
 | :email_subject_registration_approved | ゲストWi-Fi利用登録が承認されました | (利用者向け) パスワード通知メールの件名 |
 | :administrator_email | administrator@example.com | 管理者のメールアドレス(登録通知メール送信先) |
-| :new_guest_reg_note | | 登録ボタン上部に表示される注意書き |
-| :term_of_service | | 利用規約(フォームとパスワード通知メールに記載)|
+| :new_guest_reg_note | | Markdown形式 登録ボタン上部に表示される注意書き |
+| :term_of_service | | Markdown形式 利用規約(フォームとパスワード通知メールに記載) |
 | :slack_notification_enable | true/false | Slack通知を有効にするか(別途設定が必要) |
