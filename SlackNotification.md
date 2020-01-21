@@ -19,7 +19,7 @@ slack:
 ```
 
 ## Slack通知の有効化
-Rails consoleを
+Rails consoleを開いて設定を変更する。他の手段でも可。
 ```
 $ rails console
 ```
